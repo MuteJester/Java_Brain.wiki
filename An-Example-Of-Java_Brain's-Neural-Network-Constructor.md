@@ -1,4 +1,4 @@
-public class Main_Dev {
+    public class Main_Dev {
 
 	public static void main(String[] args) throws IOException {
 		Java_Brain brain = new Java_Brain();
