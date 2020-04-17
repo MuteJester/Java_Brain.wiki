@@ -5,7 +5,7 @@
 		brain.Load_CSV_File("G.csv");
 		
 		Training_Data xor = new Training_Data();
-		xor.Load_Columns_As_Data(brain, new int[] {1, 2},3);
+		xor.Load_Columns_As_Data(brain, new int[] {1, 2},new int[] {3});
 
 
 		Neural_Net network = new Neural_Net(new int[] {2,6,6,6,6,1}, xor, 0.3, -1, 1);
@@ -28,7 +28,7 @@
 
  * __Training_Data xor = new Training_Data();__ - in this line we create an instance of the 'Training_Data' class which is the class which will handle the specific columns from our "Brain" which we will feed into our neural network.
 
- * __xor.Load_Columns_As_Data(brain, new int[] {1, 2},3);__ - in this line we "load up" our Training_Data instance with the selected columns from of "Brain" ,the Load_Columns_As_Data takes as parameters the following : 1)a Java_Brain instance from which data will be pulled, 2)an array of integers which specify the columns which we want to load into our Training_Data instance ,and finally 3) the column against which the neural network will compare its output aka the true values .
+ * __xor.Load_Columns_As_Data(brain, new int[] {1, 2},new int[] {3});__ - in this line we "load up" our Training_Data instance with the selected columns from of "Brain" ,the Load_Columns_As_Data takes as parameters the following : 1)a Java_Brain instance from which data will be pulled, 2)an array of integers which specify the columns which we want to load into our Training_Data instance ,and finally 3) the columns against which the neural network will compare its output aka the true values .
 
  * __Neural_Net network = new Neural_Net(new int[] {2,6,6,6,6,1}, xor, 0.3, -1, 1);__ - in this line we create a new instance of Neural_Net which is the class which will construct our neural network , the Neural_Net constructor takes the following parameters: 1) an array on integers which describes the network structure or topology if you will, in our example you can see we pass to the constructor the int array {2,6,6,6,6,1} ,which represent the topology of a fully connected neural network which has 2 input neurons ,two hidden layers of 6 neurons each and one output neuron ,we better understand the topology format by thinking that each two numbers represent the amount of inputs and outputs of the current layer where the first number represent by itself the input layer (the same thing as putting a zero before) .so lets read it all again - we have 2 input neurons with 6 outputs which connect to another set of 6 neurons that also have 6 outputs which similarly have 6 outputs which again connect to another set of 6 neurons which all connect to 1 neuron which is our output neuron (has 6 input and 1 output). 
 
