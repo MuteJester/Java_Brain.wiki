@@ -24,7 +24,7 @@
 
   * __Java_Brain brain = new Java_Brain();__ - in this line we create a new instance of Java_Brain which like we already know will contain all our data and all our machine learning algorithms.
 
- * __brain.Load_CSV_File("Xor_Exampels.csv");__ - in this line we load into our "Brain" a CSV containing all the binary examples of a simple XOR operation.
+ * __brain.Load_CSV_File("Xor_Examples.csv");__ - in this line we load into our "Brain" a CSV containing all the binary examples of a simple XOR operation.
 
  * __Training_Data xor = new Training_Data();__ - in this line we create an instance of the 'Training_Data' class which is the class which will handle the specific columns from our "Brain" which we will feed into our neural network.
 
