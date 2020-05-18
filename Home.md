@@ -13,6 +13,6 @@
  * __the formula used to develop the K-means algorithm(there were some changes to support up to 3 dimensions)__
 ![](https://miro.medium.com/max/2040/1*n28Vz-JMfrYsEOMtrjNMTw.png)
 
-## Some of the booms used in the research process 
+## Some of the books used in the research process 
  *  Neural Network Programming with Java
 Book by Alan M. F. Souza and Fabio M. Soares - https://g.co/kgs/3rNLUC
